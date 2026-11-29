@@ -1,0 +1,5 @@
+# bash / zsh
+# Particularly for astral-sh/uv, whose tools are installed in ~/.local/bin
+if [[ -d "$HOME/.local/bin" ]]; then
+  PATH="$HOME/.local/bin:$PATH"
+fi
