@@ -33,7 +33,7 @@ setup_basher() {
 setup_clenv() {
   CLENV_ROOT=${CLENV_ROOT:-$HOME/.clenv}
   if [[ ! -d "${CLENV_ROOT}" ]]; then
-    git clone git@github.com:progrhyme/clenv.git "${CLENV_ROOT}"
+    git clone https://github.com/progrhyme/clenv.git "${CLENV_ROOT}"
     require shrc.d/load_clenv.shrc
   fi
   clam -r "$(route etc/Clamfile)"
